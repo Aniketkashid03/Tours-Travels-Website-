@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible"content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+ <!-- custom css file link -->
+    <link rel="stylesheet" type="text/css" href="new css 1.css">
+	
+</head>
+<body>
+
+<div class="container">
+
+	<h1>VALLEY-OF-FLOWERS GALLERY</h1>
+	
+	<div class="image-container">
+      <div class="image"><img src="Valley of flowers img (1).jpeg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (2).jpg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (3).jpg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (4).jpeg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (5).jpeg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (6).jpg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (7).png" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (8).jpg" alt=""></div>
+		<div class="image"><img src="Valley of flowers img (9).jpeg" alt=""></div>
+		
+	</div>
+
+	<div class="popup-image">
+		<span>&times;</span>
+		<img src="images/img.jpg" alt="">
+		
+	</div>
+
+</div>
+
+<script>
+	
+	document.querySelectorAll('.image-container img').forEach(image =>{
+		image.onclick = () =>{
+			document.querySelector('.popup-image').style.display = 'block';
+			document.querySelector('.popup-image img').src = image.getAttribute('src');
+		}
+	});
+
+document.querySelector('.popup-image span').onclick = () =>{
+	document.querySelector('.popup-image').style.display = 'none';
+}
+
+</script>
+
+
+</body>
+</html>
